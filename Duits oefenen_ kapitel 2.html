@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Duits oefenen: Kapitel 2</title>
+<meta name="claude:search" content="Oefensite voor Duitse grammatica in het Nederlands. Je oefent zwakke werkwoorden, Präteritum, Partizip II, n-Deklination, Futur, Passiv, Konjunktiv II, haben of sein en tijdsbepalingen met typ- en meerkeuzevragen. Het ziet eruit als een rustige quiz-app met uitleg na elk antwoord en een uitklapbaar schema met uitgangen.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F6F3;--card:#fff;--ink:#14181f;--muted:#5b6472;--line:#dfe3dc;--accent:#2340c4;--on:#fff;--hi:#f5c518;--gbg:#e1f3e4;--g:#1d6b34;--bbg:#fbe4e1;--b:#a3271b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151b;--card:#1b2029;--ink:#eef0f4;--muted:#9aa3b2;--line:#2b323e;--accent:#8fa6ff;--on:#0d1330;--gbg:#16301d;--g:#8fdca3;--bbg:#3a1a17;--b:#ffb4aa;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151b;--card:#1b2029;--ink:#eef0f4;--muted:#9aa3b2;--line:#2b323e;--accent:#8fa6ff;--on:#0d1330;--gbg:#16301d;--g:#8fdca3;--bbg:#3a1a17;--b:#ffb4aa;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "DM Sans",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 18px 60px}
+h1{font:700 clamp(32px,8vw,48px)/1.05 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-0.02em}
+h1 span{background:linear-gradient(transparent 62%,var(--hi) 62%)}
+.lead{color:var(--muted);margin:0 0 22px;max-width:52ch}
+button,input{font:inherit;color:inherit}
+button{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.pri{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:500}
+#chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:20px}
+.chip{text-align:left;padding:10px 12px;font-size:14px}
+.chip small{display:block;color:var(--muted);font-size:12px}
+.chip.on{border:2px solid var(--accent);padding:9px 11px}
+.top{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;margin-bottom:6px}
+.bar{height:5px;background:var(--line);border-radius:3px;margin-bottom:14px}
+#bar{height:5px;background:var(--accent);border-radius:3px;width:0;transition:width .25s}
+#card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 24px;min-height:220px}
+.lab{font-size:13px;color:var(--muted);margin-bottom:10px}
+.q{font:500 clamp(22px,5.5vw,30px)/1.3 "Bricolage Grotesque",system-ui,sans-serif;margin-bottom:18px}
+input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:18px}
+.row{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap;align-items:center}
+.row .sc{min-width:42px;padding:6px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px}
+.err{color:var(--b);font-size:14px;min-height:20px;margin-top:6px}
+.fb{margin-top:16px;padding:12px 14px;border-radius:10px;font-size:15px}
+.fb.ok{background:var(--gbg);color:var(--g)}.fb.no{background:var(--bbg);color:var(--b)}
+.fb p{margin:4px 0 0;color:var(--ink)}
+details{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-weight:500}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;margin:12px 0;min-width:560px;width:100%}
+td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+th{color:var(--muted)}
+.note{font-size:14px;color:var(--muted);margin:4px 0}
+@media (prefers-reduced-motion:reduce){#bar{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Duits oefenen: <span>kapitel 2</span></h1>
+<p class="lead">Kies een onderdeel en typ of kies je antwoord. Na elke vraag zie je direct de regel erbij. Gebaseerd op de grammatica-presentatie van Stof SO.</p>
+<div id="chips"></div>
+<div class="top"><span id="stat">Nog niet begonnen</span><span id="streak"></span></div>
+<div class="bar"><div id="bar"></div></div>
+<div id="card" aria-live="polite"></div>
+<details>
+<summary>Schema met uitgangen</summary>
+<div class="tw"><table>
+<tr><th></th><th>ich</th><th>du</th><th>er/sie/es</th><th>wir</th><th>ihr</th><th>sie/Sie</th></tr>
+<tr><td>Präsens</td><td>-e</td><td>-st</td><td>-t</td><td>-en</td><td>-t</td><td>-en</td></tr>
+<tr><td>Präsens op -d/-t</td><td>-e</td><td>-est</td><td>-et</td><td>-en</td><td>-et</td><td>-en</td></tr>
+<tr><td>Präsens op -s/-z/-ß</td><td>-e</td><td>-t</td><td>-t</td><td>-en</td><td>-t</td><td>-en</td></tr>
+<tr><td>Präteritum</td><td>-te</td><td>-test</td><td>-te</td><td>-ten</td><td>-tet</td><td>-ten</td></tr>
+<tr><td>Präteritum op -d/-t</td><td>-ete</td><td>-etest</td><td>-ete</td><td>-eten</td><td>-etet</td><td>-eten</td></tr>
+<tr><td>Konjunktiv II uitgang</td><td>-</td><td>-st</td><td>-</td><td>-en</td><td>-t</td><td>-en</td></tr>
+<tr><td>haben</td><td>hätte</td><td>hättest</td><td>hätte</td><td>hätten</td><td>hättet</td><td>hätten</td></tr>
+<tr><td>sein</td><td>wäre</td><td>wärest</td><td>wäre</td><td>wären</td><td>wäret</td><td>wären</td></tr>
+<tr><td>werden</td><td>würde</td><td>würdest</td><td>würde</td><td>würden</td><td>würdet</td><td>würden</td></tr>
+<tr><td>wissen</td><td>wüsste</td><td>wüsstest</td><td>wüsste</td><td>wüssten</td><td>wüsstet</td><td>wüssten</td></tr>
+</table></div>
+<p class="note">Modale ww: dürfte, könnte, möchte, müsste, sollte, wollte. Andere ww: würde + infinitief.</p>
+<p class="note">Partizip II zwak: ge + stam + t (op -d/-t: ge + stam + et). Scheidbaar: ausgeschaltet, abgeholt.</p>
+<p class="note">N-Deklination: der Junge, den Jungen, dem Jungen, des Jungen. Uitzondering: das Herz, des Herzens.</p>
+<p class="note">Keuzevoorzetsels: auf, über, unter, an, in, hinter, vor, neben, zwischen. Bij tijd altijd 3e naamval. Zonder voorzetsel altijd 4e naamval.</p>
+</details>
+</main>
+<script>
+const TP={pr:"Zwakke ww presens",pt:"Präteritum",p2:"Partizip II",nd:"N-Deklination",p1:"Partizip I",fu:"Futur",pa:"Passiv",kj:"Konjunktiv II",hs:"haben of sein",zt:"Tijdsbepalingen"};
+const Q=[];
+const T=(t,q,a,e)=>Q.push({t,q,a:[].concat(a),e});
+const M=(t,q,o,c,e)=>Q.push({t,q,o,c,e});
+const L=(t,list,e)=>list.forEach(x=>T(t,x[0],x[1],x[2]||e));
+const E1="Stam + uitgang: e – st – t – en – t – en (feesttenten).";
+const E2="Stam op -s, -z of -ß: bij du alleen +t.";
+const E3="Stam op -d/-t (en öffnen, zeichnen, rechnen, regnen, atmen): extra e bij du, er/sie/es en ihr.";
+const E4="Op -rn/-ln gaat alleen de n weg: sammeln, sammelt.";
+L("pr",[["wählen – du","wählst",E1],["wohnen – ihr","wohnt",E1],["suchen – ich","suche",E1],["kommen – er","kommt",E1],["heißen – du","heißt",E2],["tanzen – du","tanzt",E2],["tauschen – du","tauschst","Stam op -sch krijgt wel gewoon +st."],["warten – du","wartest",E3],["bilden – er","bildet",E3],["retten – ihr","rettet",E3],["regnen – es","regnet",E3],["zeichnen – du","zeichnest",E3],["öffnen – ihr","öffnet",E3],["sammeln – er","sammelt",E4],["Der Affe ___ den Berg hoch. (klettern)","klettert",E4],["Maria ___ . (gehen)","geht","Bij een naam, dier of voorwerp gebruik je de er/sie/es-vorm + t."],["Maria und Stefan ___ . (gehen)","gehen","Bij meerdere personen gebruik je de sie-vorm + en."],["Die Hunde ___ . (rennen)","rennen","Bij meerdere dieren gebruik je de sie-vorm + en."]]);
+const P1="Zwak Präteritum: stam + te, test, te, ten, tet, ten.";
+const P2="Stam op -d/-t: extra e in alle vormen (arbeitete, arbeitetest …).";
+L("pt",[["spielen – ich","spielte",P1],["spielen – du","spieltest",P1],["spielen – wir","spielten",P1],["spielen – ihr","spieltet",P1],["studieren – er","studierte",P1],["arbeiten – ich","arbeitete",P2],["arbeiten – du","arbeitetest",P2],["arbeiten – ihr","arbeitetet",P2],["widmen – er","widmete","Medeklinker + m/n: ook extra e (widmete, öffnete)."],["öffnen – wir","öffneten","Medeklinker + m/n: ook extra e (widmete, öffnete)."],["lernen – du","lerntest","Staat er een r voor -m/-n, dan geen extra e (lernte, formte)."],["helfen – ich (sterk)","half","Sterk: klinkerwissel, ich en er/sie/es zonder uitgang."],["laufen – du (sterk)","liefst","Sterk: klinkerwissel, du krijgt +st."]]);
+const D1="Voltooid deelwoord zwak: ge + stam + t.";
+const D2="Stam op -d/-t: ge + stam + et.";
+const D3="Scheidbaar ww: ge komt in het midden (aus-ge-schaltet).";
+L("p2",[["fragen","gefragt",D1],["spielen","gespielt",D1],["reisen","gereist",D1],["wandern","gewandert",D1],["warten","gewartet",D2],["arbeiten","gearbeitet",D2],["landen","gelandet",D2],["regnen","geregnet",D2],["ausschalten","ausgeschaltet",D3],["abholen","abgeholt",D3],["nachfragen","nachgefragt",D3]].map(x=>["Partizip II van: "+x[0],x[1],x[2]]));
+const N1="Zwakke n-woorden krijgen -(e)n in de 2e, 3e en 4e naamval enkelvoud en in het hele meervoud.";
+L("nd",[["Ich kenne den ___ . (der Student)","Studenten"],["Wir helfen dem ___ . (der Kollege)","Kollegen"],["Ich sehe den ___ . (der Löwe)","Löwen"],["Das Buch des ___ . (der Junge)","Jungen"],["Ich kenne den ___ . (der Polizist)","Polizisten"],["Ich sehe die ___ . (Meervoud van der Franzose)","Franzosen"],["Ich spreche mit dem ___ . (der Nachbar)","Nachbarn","Uitzonderingen: der Nachbar, der Bauer en der Herr krijgen alleen +n."],["Ich sehe den ___ . (der Herr)","Herrn","Uitzonderingen: der Nachbar, der Bauer en der Herr krijgen alleen +n."],["Die Farbe des ___ . (der Name)","Namens","Der Buchstabe, der Gedanke en der Name krijgen in de 2e naamval +ns."],["Die Liebe des ___ . (das Herz)","Herzens","Das Herz is de enige uitzondering: onzijdig, maar toch een n-woord."]],N1);
+M("nd","Welk geslacht hebben bijna alle n-woorden?",["mannelijk (der)","vrouwelijk (die)","onzijdig (das)"],0,"Alle n-woorden zijn mannelijk, behalve das Herz.");
+const A1="Partizip I: infinitief + d, gebruikt als bijvoeglijk naamwoord.";
+L("p1",[["Partizip I van: weinen","weinend"],["Partizip I van: lächeln","lächelnd"],["Partizip I van: sprechen","sprechend"],["Partizip I van: arbeiten","arbeitend"],["Das ___ Kind sitzt im Bett. (weinen)","weinende"],["Diese ___ Frau gefällt mir. (lächeln)","lächelnde"],["Ich sehe einen ___ Mann. (sprechen)","sprechenden"]],A1);
+const F1="Toekomende tijd: een vorm van werden + infinitief aan het einde.";
+L("fu",[["Er ___ es dir morgen erzählen.","wird"],["___ du sie auch einladen?","Wirst"],["Es ___ heute noch regnen.","wird"],["Mama, ich ___ jetzt immer lieb sein.","werde"],["Ihr ___ euch sofort entschuldigen!","werdet"],["Wir ___ morgen kommen.","werden"]],F1);
+M("fu","Du wirst mir sofort das Geld zurückgeben. Wat drukt dit uit?",["een opdracht","een plan","een belofte"],0,"Futur kan ook een opdracht zijn, als alternatief voor de gebiedende wijs.");
+M("fu","Mag je in het Duits de tegenwoordige tijd gebruiken voor de toekomst?",["Ja, net als in het Nederlands","Nee, altijd werden"],0,"Ja: Er erzählt es dir morgen.");
+const PS="Passief: werden + voltooid deelwoord.";
+const PW="Passief met sein: sein + voltooid deelwoord + worden aan het einde.";
+L("pa",[["Der Kuchen ___ gebacken.","wird",PS],["Die Tür ___ aufgemacht.","wird",PS],["Das wird ___ vielen Menschen behauptet. (door)","von","‘Door’ wie het doet vertaal je met von."],["Das Rathaus ist 1952 gebaut ___ .","worden",PW],["Der Motor ist von meinem Vater repariert ___ .","worden",PW]]);
+M("pa","Is dit passief? Ich bin ins Krankenhaus gegangen.",["Nee, gewoon Perfekt","Ja, want er staat bin"],0,"‘Worden’ voeg je alleen toe bij passieve zinnen.");
+const K1="Haben, sein, werden, wissen en de modale ww hebben eigen zou-vormen. Uitgangen: – / st / – / en / t / en.";
+L("kj",[["haben","ich","hätte"],["haben","du","hättest"],["haben","ihr","hättet"],["sein","ich","wäre"],["sein","du","wärest"],["sein","wir","wären"],["werden","du","würdest"],["wissen","ich","wüsste"],["können","ich","könnte"],["müssen","wir","müssten"],["dürfen","ihr","dürftet"],["sollen","du","solltest"],["mögen","ich","möchte"]].map(x=>[x[0]+" – "+x[1]+" (zou-vorm)",x[2],K1]));
+T("kj","Ik zou een trui meenemen: Ich ___ einen Pullover mitnehmen.","würde","Bij alle andere werkwoorden: würde + hele werkwoord.");
+T("kj","Zouden jullie hem helpen? ___ ihr ihm helfen?","Würdet","Bij alle andere werkwoorden: würde + hele werkwoord.");
+T("kj","Zou ik je kunnen helpen? ___ ich dir helfen?","Könnte",K1);
+M("kj","Würdet ihr gern Schauspieler? Wat betekent dit?",["Zouden jullie graag acteur worden?","Zouden jullie graag acteur zijn?"],0,"Würden zonder infinitief betekent ‘zou(den) worden’.");
+M("kj","Bij welke werkwoorden zie je het verschil tussen zou-vorm en verleden tijd niet?",["wollen en sollen","können en müssen","haben en sein"],0,"Bij wollen en sollen zijn ze gelijk.");
+const H1="haben bij: transitieve ww, reflexieve ww, modale ww, weerww (regnen), anfangen/beginnen/zunehmen/abnehmen/aufhören en ww zonder plaats- of toestandsverandering.";
+const H2="sein bij: beweging met plaatsverandering (gehen, laufen, fahren), toestandsverandering (aufwachen, einschlafen, sterben) en bleiben, sein, werden.";
+[["gehen",1],["schlafen",0],["laufen",1],["einschlafen",1],["bleiben",1],["sterben",1],["regnen",0],["anfangen",0],["aufhören",0],["zunehmen",0],["aufstehen",1],["fahren",1],["werden",1],["passieren",1]].forEach(x=>M("hs","Perfekt van ‘"+x[0]+"’: haben of sein?",["haben","sein"],x[1],x[1]?H2:H1));
+L("hs",[["Er ___ gelaufen.","ist",H2],["Wir ___ zu Hause geblieben.","sind",H2],["Max ___ geschlafen.","hat",H1],["Es ___ geregnet.","hat",H1],["Ich ___ mich verlaufen.","habe",H1],["Wir ___ uns in Berlin kennengelernt.","haben",H1]]);
+const Z1="Keuzevoorzetsels bij tijd krijgen altijd de 3e naamval (im = in dem, am = an dem).";
+L("zt",[["in december: ___ Dezember","im",Z1],["in de lente: ___ Frühling","im",Z1],["over een week: ___ einer Woche","in",Z1],["op donderdag: ___ Donnerstag","am",Z1],["in de avond: ___ Abend","am",Z1],["een jaar geleden: ___ einem Jahr","vor",Z1],["na een tijdje: ___ einer Weile","nach","Nach en seit hebben altijd de 3e naamval."],["sinds een jaar: ___ einem Jahr","seit","Nach en seit hebben altijd de 3e naamval."],["van 3 februari: ___ 3. Februar","vom","Von heeft altijd de 3e naamval (vom = von dem)."],["tot en met 15 maart: ___ 15. März","bis zum","Bij ‘bis zu’ bepaalt zu de naamval (altijd 3e)."],["om kwart voor negen: ___ Viertel vor neun","um","Um en für hebben altijd de 4e naamval."],["voor een jaar: ___ ein Jahr","für","Um en für hebben altijd de 4e naamval."],["vorige maand: ___ Monat (m)","letzten","Zonder voorzetsel staat een tijdsbepaling altijd in de 4e naamval."],["dit jaar: ___ Jahr (o)","dieses","Zonder voorzetsel staat een tijdsbepaling altijd in de 4e naamval."],["volgende week: ___ Woche (v)","nächste","Zonder voorzetsel staat een tijdsbepaling altijd in de 4e naamval."]]);
+M("zt","Een tijdsbepaling zonder voorzetsel staat altijd in de …",["4e naamval","3e naamval","2e naamval"],0,"Geen voorzetsel? Dan altijd 4e naamval.");
+const $=id=>document.getElementById(id);
+let deck=[],i=0,ok=0,n=0,streak=0,missed=[],total=0,topic=null,answered=false;
+const shuf=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+const norm=s=>s.trim().toLowerCase().replace(/\s+/g," ");
+const flat=s=>norm(s).replace(/ä/g,"a").replace(/ö/g,"o").replace(/ü/g,"u").replace(/ß/g,"ss").replace(/ae/g,"a").replace(/oe/g,"o").replace(/ue/g,"u");
+function el(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e}
+function chips(){const c=$("chips");c.innerHTML="";[["mix","Toetsmodus"]].concat(Object.entries(TP)).forEach(x=>{const b=el("button",null,"chip"+(x[0]===topic?" on":""));b.appendChild(document.createTextNode(x[1]));b.appendChild(el("small",x[0]==="mix"?"20 vragen door elkaar":Q.filter(q=>q.t===x[0]).length+" vragen"));b.onclick=()=>start(x[0]);c.appendChild(b)})}
+function stat(){$("stat").textContent=n?"Goed: "+ok+" van "+n:"Nog niet begonnen";$("streak").textContent=streak>1?"Reeks: "+streak:"";$("bar").style.width=total?(Math.min(i+(answered?1:0),total)/total*100)+"%":"0"}
+function start(t,pool){topic=t;deck=pool||(t==="mix"?shuf(Q).slice(0,20):shuf(Q.filter(q=>q.t===t)));total=deck.length;i=0;ok=0;n=0;streak=0;missed=[];answered=false;chips();show();$("card").scrollIntoView({behavior:"smooth",block:"nearest"})}
+function welcome(){const c=$("card");c.innerHTML="";c.appendChild(el("div","Kies hierboven een onderdeel, of start de toetsmodus met een mix van alles.","q"));const b=el("button","Start toetsmodus","pri");b.onclick=()=>start("mix");c.appendChild(b)}
+function show(){stat();const c=$("card");if(i>=deck.length){finish();return}const q=deck[i];answered=false;c.innerHTML="";c.appendChild(el("div",TP[q.t]+", vraag "+(i+1)+" van "+deck.length,"lab"));c.appendChild(el("div",q.q,"q"));
+if(q.o){q.o.forEach((o,k)=>{const b=el("button",o,"opt");b.onclick=()=>judge(k);c.appendChild(b)})}
+else{const inp=el("input");inp.id="ans";inp.type="text";inp.placeholder="Typ je antwoord";inp.autocomplete="off";inp.autocapitalize="off";inp.setAttribute("aria-label","Antwoord");inp.oninput=()=>{$("err").textContent=""};c.appendChild(inp);const r=el("div",null,"row");["ä","ö","ü","ß"].forEach(ch=>{const b=el("button",ch,"sc");b.onclick=()=>{inp.focus();const s=inp.selectionStart,e=inp.selectionEnd;inp.value=inp.value.slice(0,s)+ch+inp.value.slice(e);inp.setSelectionRange(s+1,s+1)};r.appendChild(b)});const go=el("button","Controleer","pri");go.style.marginLeft="auto";go.onclick=check;r.appendChild(go);c.appendChild(r);const er=el("div","","err");er.id="err";c.appendChild(er);inp.focus()}
+const fb=el("div");fb.id="fb";c.appendChild(fb)}
+function check(){if(answered)return;const inp=$("ans");if(!norm(inp.value)){$("err").textContent="Typ eerst een antwoord";return}const q=deck[i];const good=q.a.some(a=>norm(a)===norm(inp.value));let note="";if(!good&&q.a.some(a=>flat(a)===flat(inp.value)))note="Bijna: let op ä, ö, ü of ß. ";inp.readOnly=true;done(good,note)}
+function judge(k){if(answered)return;const q=deck[i];document.querySelectorAll(".opt").forEach((b,j)=>{b.style.pointerEvents="none";if(j===q.c){b.style.background="var(--gbg)";b.style.color="var(--g)";b.style.borderColor="var(--g)"}else if(j===k){b.style.background="var(--bbg)";b.style.color="var(--b)";b.style.borderColor="var(--b)"}});done(k===q.c,"")}
+function done(good,note){answered=true;n++;const q=deck[i];if(good){ok++;streak++}else{streak=0;missed.push(q)}stat();const right=q.a?q.a[0]:q.o[q.c];const fb=$("fb");fb.className="fb "+(good?"ok":"no");fb.appendChild(el("strong",good?"Goed!":note+"Het goede antwoord: "+right));fb.appendChild(el("p",q.e));const nx=el("button","Volgende","pri");nx.style.marginTop="10px";nx.onclick=next;fb.appendChild(nx);nx.focus()}
+function next(){i++;show()}
+function finish(){const c=$("card");c.innerHTML="";stat();const pct=n?Math.round(ok/n*100):0;c.appendChild(el("div","Klaar: "+ok+" van "+n+" goed ("+pct+"%)","q"));c.appendChild(el("p",pct>=90?"Sterk bezig, dit zit er al goed in.":pct>=70?"Mooi, herhaal de fouten nog even.":"Doe de fouten nog een keer, dan zit het er straks in.","lead"));const r=el("div",null,"row");const a=el("button","Opnieuw","pri");a.onclick=()=>start(topic);r.appendChild(a);if(missed.length){const m=missed.slice();const b=el("button","Alleen fouten ("+m.length+")");b.onclick=()=>start(topic,shuf(m));r.appendChild(b)}c.appendChild(r)}
+document.addEventListener("keydown",e=>{if(e.key!=="Enter"||!deck.length||i>=deck.length)return;if(answered){if(document.activeElement&&document.activeElement.tagName==="BUTTON")return;next()}else if(!deck[i].o){check()}});
+chips();welcome();
+</script>
+</body>
+</html>
